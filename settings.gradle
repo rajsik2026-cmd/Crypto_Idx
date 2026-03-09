@@ -1,0 +1,2 @@
+rootProject.name="CryptoIDXSignalPro"
+include(":app")
